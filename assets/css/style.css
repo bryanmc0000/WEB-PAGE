@@ -1,0 +1,19 @@
+.accordion-button {
+    padding: 20px; /* Aumenta el tamaño del botón */
+    font-size: 1.2rem; /* Agranda el texto */
+}
+
+.accordion-body {
+    padding: 20px; /* Aumenta el espacio interno del contenido */
+    font-size: 1rem; /* Ajusta el tamaño del texto */
+    min-height: 100px; /* Asegura una altura mínima */
+}
+
+.accordion-item {
+    margin-bottom: 10px; /* Agrega espacio entre elementos */
+    border-radius: 10px; /* Redondea los bordes para mejorar la apariencia */
+    border: 1px solid #ddd; /* Opcional: agrega borde para resaltar los ítems */
+}
+
+
+    

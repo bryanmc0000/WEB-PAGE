@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRAW FILMS | Producción Audiovisual</title>
+    <!-- Tailwind CSS (Minimalist-Cinematic styles) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deep: '#050505',
+                        charcoal: '#111111',
+                    },
+                    fontFamily: {
+                        serif: ['"Anton"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts for High-End Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base aesthetics */
+        body {
+            background-color: #050505;
+            color: #f3f4f6;
+        }
+        /* Fullscreen Vimeo Background Wrapper */
+        .vimeo-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: -1;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .vimeo-wrapper iframe {
+            width: 100vw;
+            height: 56.25vw; /* 16:9 ratio */
+            min-height: 100vh;
+            min-width: 177.77vh; 
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        /* Subtle Gradient Overlay for legibility */
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(5,5,5,0.4) 0%, rgba(5,5,5,0.8) 80%, rgba(5,5,5,1) 100%);
+        }
+        /* Minimalist Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #222;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body class="antialiased font-sans selection:bg-white selection:text-black">
+<!-- 1. NAVEGACIÓN (Sticky Header) -->
+<nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-transparent py-6">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="#inicio" class="text-2xl font-serif font-semibold tracking-widest text-white uppercase z-50 relative">Braw Films</a>
+        
+        <!-- Navbar Desktop -->
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-light text-gray-300">
+            <a href="#inicio" class="hover:text-white transition-colors duration-300">Inicio</a>
+            <a href="#nosotros" class="hover:text-white transition-colors duration-300">Nosotros</a>
+            <a href="#portafolio" class="hover:text-white transition-colors duration-300">Proyectos</a>
+            <a href="#equipo" class="hover:text-white transition-colors duration-300">Equipo</a>
+            <a href="#contacto" class="hover:text-white transition-colors duration-300">Contacto</a>
+        </div>
+        <!-- Mebú Hamburguesa Mobile -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none z-50 relative">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </div>
+    <!-- Mobile Menu Modal -->
+    <div id="mobile-menu" class="fixed inset-0 bg-deep bg-opacity-95 backdrop-blur-md flex flex-col justify-center items-center space-y-8 opacity-0 pointer-events-none transition-opacity duration-300 z-40">
+        <a href="#inicio" class="mobile-link text-2xl font-serif text-white hover:text-gray-400 transition-colors">Inicio</a>
+        <a href="#nosotros" class="mobile-link text-2xl font-serif text-white hover:text-gray-400 transition-colors">Nosotros</a>
+        <a href="#portafolio" class="mobile-link text-2xl font-serif text-white hover:text-gray-400 transition-colors">Proyectos</a>
+        <a href="#equipo" class="mobile-link text-2xl font-serif text-white hover:text-gray-400 transition-colors">Equipo</a>
+        <a href="#contacto" class="mobile-link text-2xl font-serif text-white hover:text-gray-400 transition-colors">Contacto</a>
+    </div>
+</nav>
+<!-- 2. HERO SECTION / SHOWREEL -->
+<section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+    <!-- VIMEO BACKGROUND 
+         INSTRUCCIÓN: Reemplaza "918641913" por el ID real de tu video de showreel en Vimeo. -->
+    <div class="vimeo-wrapper">
+        <!-- El parámetro ?background=1 elimina los controles, el audio, y el overlay, dejándolo como fondo. -->
+        <iframe src="https://player.vimeo.com/video/1087604935?background=1&autoplay=1&loop=1&byline=0&title=0" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+    
+    <!-- Oscurecido para resaltar el texto -->
+    <div class="absolute inset-0 hero-overlay z-0"></div>
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-semibold text-white mb-6 uppercase tracking-wider leading-tight drop-shadow-2xl">Braw Films</h1>
+        <p class="text-sm md:text-xl font-light text-gray-300 uppercase tracking-[0.3em]">Videográfo & Productor audiovisual</p>
+    </div>
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 animate-pulse">
+        <a href="#nosotros" class="text-white opacity-50 hover:opacity-100 transition-opacity">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </a>
+    </div>
+</section>
+<!-- 3. NOSOTROS (Filosofía minimalista) -->
+<section id="nosotros" class="py-32 bg-deep border-b border-gray-900">
+    <div class="max-w-6xl mx-auto px-6 md:px-12 text-center">
+        <h2 class="text-3xl md:text-5xl font-serif font-light text-white mb-16 leading-relaxed">
+            "Inspiramos a mostrar <br/><span class="italic text-gray-500">lo mejor de ti</span>."
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 mt-24 text-left">
+            <div>
+                <h3 class="text-xs uppercase tracking-widest text-gray-600 border-b border-gray-800 pb-4 mb-6">Misión</h3>
+                <p class="font-light text-gray-400 leading-relaxed text-sm md:text-base">Creamos producciones audiovisuales de alta calidad, diseñadas para capturar y proyectar al mundo la verdadera esencia de tu visión con un estilo cinematográfico inigualable.</p>
+            </div>
+            <div>
+                <h3 class="text-xs uppercase tracking-widest text-gray-600 border-b border-gray-800 pb-4 mb-6">Visión</h3>
+                <p class="font-light text-gray-400 leading-relaxed text-sm md:text-base">Consolidarnos como el referente definitivo en la creación de narrativas visuales estéticas, originales y profundas a nivel nacional e internacional.</p>
+            </div>
+            <div>
+                <h3 class="text-xs uppercase tracking-widest text-gray-600 border-b border-gray-800 pb-4 mb-6">Valores</h3>
+                <ul class="font-light text-gray-400 space-y-2 text-sm md:text-base">
+                    <li>Compromiso Cinematográfico</li>
+                    <li>Innovación Tecnológica</li>
+                    <li>Libertad Creativa</li>
+                    <li>Colaboración Artística</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- 4. GALERÍA DE PROYECTOS -->
+<section id="portafolio" class="py-32 bg-charcoal">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="mb-16 flex flex-col md:flex-row justify-between items-start md:items-end">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-serif text-white mb-4">PROYECTOS</h2>
+                <p class="text-gray-400 font-light tracking-wide text-sm md:text-base">Proyectos destacados en Dirección, Foto y Color Grading</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <!-- PROYECTO 1 -->
+            <div class="group relative overflow-hidden bg-black cursor-pointer aspect-video" onclick="openLightbox('943719816')">
+                <div style="padding:56.22% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1087604935?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;loop=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Rally de las naciones 2025"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+                <!-- Contenido Texto Hover -->
+                <div class="absolute inset-x-0 bottom-0 p-6 md:p-8 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 z-10 bg-gradient-to-t from-black to-transparent">
+                    <h3 class="text-xl md:text-2xl font-serif text-white mb-2">VIDEO 1</h3>
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Edición</p>
+                </div>
+            </div>
+            <!-- PROYECTO 2 -->
+            <!-- INSTRUCCIÓN: Cambia el ID de vimeo en openLightbox('TU_ID_VIMEO_AQUI') -->
+            <div class="group relative overflow-hidden bg-black cursor-pointer aspect-video" onclick="openLightbox('1091336776')"> 
+                <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1091336776?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;loop=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="El arte de la niñez"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+                <div class="absolute inset-x-0 bottom-0 p-6 md:p-8 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 z-10 bg-gradient-to-t from-black to-transparent">
+                    <h3 class="text-xl md:text-2xl font-serif text-white mb-2">VIDEO 2</h3>
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Producción / Color</p>
+                </div>
+            </div>
+            <!-- PROYECTO 3 -->
+            <div class="group relative overflow-hidden bg-black cursor-pointer aspect-video" onclick="openLightbox('')">
+                <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1097094417?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;loop=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Nadie sabe"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+                <div class="absolute inset-x-0 bottom-0 p-6 md:p-8 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 z-10 bg-gradient-to-t from-black to-transparent">
+                    <h3 class="text-xl md:text-2xl font-serif text-white mb-2">VIDEO 3</h3>
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Cinematografía</p>
+                </div>
+            </div>
+            
+            <!-- Puedes clonar el div <div class="group relative..."></div> aquí arriba para agregar más proyectos -->
+        </div>
+    </div>
+</section>
+<!-- 5. EQUIPO Y SERVICIOS -->
+<section id="equipo" class="py-32 bg-deep text-white border-t border-gray-900 border-b">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+        <!-- Imagen del equipo -->
+        <div class="lg:w-1/2 relative group">
+            <div class="absolute inset-0 bg-gradient-to-r from-deep to-transparent z-10 opacity-50"></div>
+            <img src="assets/img/equipo.webp" alt="Equipo de Braw Films" class="w-full h-auto object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" loading="lazy">
+        </div>
+        
+        <!-- Texto descriptivo -->
+        <div class="lg:w-1/2">
+            <h2 class="text-xs uppercase tracking-widest text-gray-600 mb-6">Director Creativo</h2>
+            <h3 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">BRAYAN MEDINA</h3>
+            
+            <p class="font-light text-gray-400 leading-relaxed mb-12 text-sm md:text-base">
+                Productor audiovisual por más de 3 años, encargado de embellecer ideas por medio de conceptos visuales únicos.
+                <br><br>
+                Desde producciones complejas hasta la postrproducción de video, creamos un  proyecto único. 
+            </p>
+            <!-- Capacidades / Servicios Estilizados -->
+            <div class="grid grid-cols-2 gap-8 pt-8 border-t border-gray-900">
+                <div>
+                    <h4 class="text-lg font-serif text-white mb-3">Producción</h4>
+                    <ul class="text-sm font-light text-gray-500 space-y-2">
+                        <li>Producción de programas</li>
+                        <li>Dirección de fotografía</li>
+                        <li>Operación de Cámara</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-serif text-white mb-3">Postproducción</h4>
+                    <ul class="text-sm font-light text-gray-500 space-y-2">
+                        <li>Edición Offline / Online</li>
+                        <li>Color Grading (DaVinci Resolve)</li>
+                        <li>Animación 2D</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- 6. CONTACTO (Footer Minimalista) -->
+<footer id="contacto" class="py-32 bg-black flex flex-col items-center justify-center text-center">
+    <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-serif text-white mb-8">Hablemos de tu proyecto</h2>
+        <p class="text-gray-400 font-light mb-14 max-w-lg mx-auto text-sm md:text-base">Llevemos tu visión al siguiente nivel. Contáctanos para discutir ideas, cotizaciones o colaboraciones creativas.</p>
+        
+        <a href="mailto:info@brawfilms.mx" class="inline-block border-b border-gray-600 hover:border-white text-gray-300 hover:text-white pb-2 transition-all duration-300 uppercase tracking-widest text-md md:text-lg mb-20 font-serif italic">
+            info@brawfilms.mx
+        </a>
+        <!-- Redes Sociales -->
+        <div class="flex space-x-10 justify-center mb-16">
+            <!-- Instagram -->
+            <!-- INSTRUCCIÓN: Sustituye el "#" por la URL de tu perfil de Instagram -->
+            <a href="https://www.instagram.com/brayan___mc/" class="text-gray-600 hover:text-white transition-colors duration-300 transform hover:scale-110">
+                <span class="sr-only">Instagram</span>
+                <svg class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" /></svg>
+            </a>
+            <!-- Vimeo -->
+            <!-- INSTRUCCIÓN: Sustituye el "#" por la URL de tu perfil de Vimeo -->
+            <a href="https://vimeo.com/user224473916?fl=pp&fe=sh" class="text-gray-600 hover:text-white transition-colors duration-300 transform hover:scale-110">
+                <span class="sr-only">Vimeo</span>
+                <svg class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M22.396 7.164c-.093 2.026-1.507 4.8-4.245 8.32C15.322 19.161 12.93 21 11.004 21c-1.424 0-2.614-1.328-3.57-3.985-1.044-3.525-1.636-5.46-2.22-5.46-.145 0-.671.36-1.579 1.077l-.98-1.233c.969-.877 1.986-1.879 3.056-2.996 1.411-1.47 2.398-2.262 2.96-2.378 1.493-.306 2.42.333 2.784 1.916.425 2.054.831 3.996 1.218 5.829.472 2.026.96 3.037 1.464 3.037.408 0 1.21-.864 2.404-2.593 1.076-1.58 1.637-2.735 1.685-3.468.084-1.497-.565-2.247-1.95-2.247-.643 0-1.323.16-2.04.482 1.341-4.269 3.655-6.223 6.942-5.864 2.19.239 3.251 1.708 3.195 4.417z"/></svg>
+            </a>
+        </div>
+        
+        <p class="text-xs text-gray-700 uppercase tracking-widest">&copy; 2026 Braw Films. Todos los derechos reservados.</p>
+    </div>
+</footer>
+<!-- LIGHTBOX MODAL PARA VIDEOS DE VIMEO -->
+<div id="lightbox" class="fixed inset-0 z-[100] flex items-center justify-center bg-black bg-opacity-95 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300">
+    <!-- Botón Cerrar -->
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-gray-400 hover:text-white focus:outline-none z-[110] transition-colors">
+        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path></svg>
+    </button>
+    
+    <!-- Contenedor del Iframe -->
+    <div id="lightbox-content" class="w-full max-w-6xl px-4 lg:px-0 transform scale-95 transition-transform duration-300 delay-100 shadow-2xl">
+        <!-- El iframe se genera dinámicamente mediante el script -->
+    </div>
+</div>
+<!-- SCRIPTS PARA INTERACTIVIDAD -->
+<script>
+    // 1. STICKY HEADER (Cambio de fondo al hacer scroll)
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('bg-deep', 'bg-opacity-95', 'backdrop-blur-md', 'border-b', 'border-gray-900', 'py-4');
+            navbar.classList.remove('bg-transparent', 'py-6');
+        } else {
+            navbar.classList.add('bg-transparent', 'py-6');
+            navbar.classList.remove('bg-deep', 'bg-opacity-95', 'backdrop-blur-md', 'border-b', 'border-gray-900', 'py-4');
+        }
+    });
+    // 2. MENÚ MÓVIL
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    let isMenuOpen = false;
+    function toggleMenu() {
+        isMenuOpen = !isMenuOpen;
+        if (isMenuOpen) {
+            mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+            // Cambiar icono a X
+            mobileMenuBtn.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path></svg>';
+        } else {
+            mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+            // Cambiar icono a Hamburguesa
+            mobileMenuBtn.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>';
+        }
+    }
+    mobileMenuBtn.addEventListener('click', toggleMenu);
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            if (isMenuOpen) toggleMenu();
+        });
+    });
+    // 3. LIGHTBOX DE VIMEO
+    const lightbox = document.getElementById('lightbox');
+    const lightboxContent = document.getElementById('lightbox-content');
+    function openLightbox(vimeoId) {
+        // Se construye el iframe al momento de hacer clic para mejorar los tiempos de carga iniciales del sitio.
+        lightboxContent.innerHTML = `
+            <div class="relative w-full pb-[56.25%] overflow-hidden rounded-sm shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+                <iframe src="https://player.vimeo.com/video/${vimeoId}?autoplay=1&color=ffffff&title=0&byline=0&portrait=0" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        `;
+        lightbox.classList.remove('opacity-0', 'pointer-events-none');
+        
+        // Timeout ligero para que ocurra la transición CSS de escalado
+        setTimeout(() => {
+            lightboxContent.classList.remove('scale-95');
+            lightboxContent.classList.add('scale-100');
+        }, 50);
+        
+        // Desactivar scroll global
+        document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+        lightboxContent.classList.remove('scale-100');
+        lightboxContent.classList.add('scale-95');
+        lightbox.classList.add('opacity-0', 'pointer-events-none');
+        
+        // Destruir el iframe después de la animación para frenar el audio
+        setTimeout(() => {
+            lightboxContent.innerHTML = '';
+        }, 300);
+        // Reactivar scroll global
+        document.body.style.overflow = '';
+    }
+    // Cerrar Lightbox al hacer click en el fondo (fuera del video)
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            closeLightbox();
+        }
+    });
+    // Cerrar Lightbox con ESC
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightbox.classList.contains('opacity-0')) {
+            closeLightbox();
+        }
+    });
+</script>
+</body>
+</html> 
